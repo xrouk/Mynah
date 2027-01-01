@@ -54,7 +54,7 @@ check that a file came from us and wasn't changed. Download the `.minisig` file 
 to it, then run this in the same folder:
 
 ```powershell
-minisign -Vm Mynah-1.4.1-setup.exe -P RWQ9bjPMRHW04jNxwyYVgj0fC3pnvl5ZGeBQsmjgCikin5GqRhwuuZo3
+minisign -Vm Mynah-1.5.0-setup.exe -P RWQ9bjPMRHW04jNxwyYVgj0fC3pnvl5ZGeBQsmjgCikin5GqRhwuuZo3
 ```
 
 It should say `Signature and comment signature verified`. The same public key is in
@@ -72,6 +72,8 @@ It should say `Signature and comment signature verified`. The same public key is
 - **Trim and cut** a sound without touching its file, so you can always undo it.
 - **Online sounds**: search [Myinstants](https://www.myinstants.com), listen, and add
   what you like to your soundboard.
+- **Play something through your mic**: a song or sound file with a seek bar and volume,
+  or the sound of an open app, like a video in your browser.
 - **Clip** turns the last 15 seconds into a sound pad. **Record** saves everything
   others hear to `recordings`.
 - **Voice Lab**: learn a voice from a short clip, blend two voices, import RVC v2
@@ -103,6 +105,8 @@ natural voice is only sent when you switch **AI off**.
 - If the sound breaks up, choose a lighter setting under Settings, Quality and speed.
 - If you unplug your headphones or microphone, Mynah uses them again by itself once
   they're back.
+- Sending an app's sound needs Windows 10 version 2004 or newer. All of that app's sound
+  goes out: for a browser, every tab. Check that you may share what you play.
 - Online sounds come from Myinstants, which isn't part of Mynah. It sees your internet
   address when you open that view, search, listen or add. People upload the sounds
   there, so check that you may use one before you stream or publish it.

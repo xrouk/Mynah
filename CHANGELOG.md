@@ -2,6 +2,12 @@
 
 Downloads are on the [Releases](https://github.com/xrouk/Mynah/releases) page.
 
+## 1.5.0 (1 January 2027)
+
+- **Play a clip through your mic.** A player under the soundboard plays any song or sound file, or one of your own sounds, to the people you talk to. Jump anywhere with its seek bar, pause it, and set its volume while it plays.
+- **Send an app through your mic.** Pick an open app in the same player, like a browser with a YouTube video, and the people you talk to hear its sound while you keep hearing it too. All of that app's sound goes out: for a browser, every tab.
+- **Fixed:** after an update, Windows could keep showing the old icon in the taskbar.
+
 ## 1.4.1 (1 January 2027)
 
 - **A new theme: DR. Nebbington.** Deep greens, lime, slate and brown. Find it in Settings.
