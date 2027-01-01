@@ -54,7 +54,7 @@ check that a file came from us and wasn't changed. Download the `.minisig` file 
 to it, then run this in the same folder:
 
 ```powershell
-minisign -Vm Mynah-1.4.0-setup.exe -P RWQ9bjPMRHW04jNxwyYVgj0fC3pnvl5ZGeBQsmjgCikin5GqRhwuuZo3
+minisign -Vm Mynah-1.4.1-setup.exe -P RWQ9bjPMRHW04jNxwyYVgj0fC3pnvl5ZGeBQsmjgCikin5GqRhwuuZo3
 ```
 
 It should say `Signature and comment signature verified`. The same public key is in
@@ -77,7 +77,7 @@ It should say `Signature and comment signature verified`. The same public key is
 - **Voice Lab**: learn a voice from a short clip, blend two voices, import RVC v2
   models, stack 12 effects, or convert a whole recording.
 - **Autotune**: a voice card that snaps your own voice to the notes of A minor.
-- **Colors**: 11 themes, light and dark, plus any highlight color, in Settings.
+- **Colors**: 12 themes, light and dark, plus any highlight color, in Settings.
 - **System tray**: minimizing tucks Mynah away by the clock, where it keeps
   changing your voice and shortcuts keep working. Click the bird to bring it back,
   or right-click it to start, stop, mute or quit. Settings, Run in the background

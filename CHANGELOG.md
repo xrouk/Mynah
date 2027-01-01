@@ -2,6 +2,10 @@
 
 Downloads are on the [Releases](https://github.com/xrouk/Mynah/releases) page.
 
+## 1.4.1 (1 January 2027)
+
+- **A new theme: DR. Nebbington.** Deep greens, lime, slate and brown. Find it in Settings.
+
 ## 1.4.0 (1 January 2027)
 
 - **Juniper, made new.** She has an AI model of her own now, trained only on her voice. She sounds fuller and more natural, and your words come through clearer. She finds the right pitch for your voice by herself.
