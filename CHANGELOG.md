@@ -2,6 +2,11 @@
 
 Downloads are on the [Releases](https://github.com/xrouk/Mynah/releases) page.
 
+## 1.6.0 (2 January 2027)
+
+- **Robin and Miles, made new.** Like Juniper, each has an AI model of their own now. They sound fuller and more natural, your words come through clearer, and they find the right pitch for your voice by themselves. They take about 1 second of delay and run best on a graphics card.
+- **The AI starts off.** Mynah opens with AI off, so Start sends your own voice. Turn AI on, or press Play on a voice, when you want to change it.
+
 ## 1.5.0 (1 January 2027)
 
 - **Play a clip through your mic.** A player under the soundboard plays any song or sound file, or one of your own sounds, to the people you talk to. Jump anywhere with its seek bar, pause it, and set its volume while it plays.
