@@ -1,6 +1,6 @@
 Third-party software and models in Mynah
 
-Mynah's own code is MIT licensed, see LICENSE. Everything below belongs to its
+Mynah itself is not open source: all rights are reserved. Everything below belongs to its
 authors, who don't endorse Mynah.
 
 AI MODELS (in the release download)
@@ -83,6 +83,7 @@ Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0 (full text furth
 CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/legalcode
 
 ContentVec: MIT. RMVPE: Apache License 2.0. RVC: MIT, Copyright (c) 2023 RVC-Project.
+The voices in the voices folder were trained from RVC v2's base model.
 ONNX files from https://huggingface.co/TigreGotico/voiceclonnx-rvc
 
 ONNX Runtime: MIT, Copyright (c) Microsoft Corporation.

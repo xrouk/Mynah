@@ -2,6 +2,21 @@
 
 Downloads are on the [Releases](https://github.com/xrouk/Mynah/releases) page.
 
+## 1.4.0 (1 January 2027)
+
+- **Juniper, made new.** She has an AI model of her own now, trained only on her voice. She sounds fuller and more natural, and your words come through clearer. She finds the right pitch for your voice by herself.
+- **A new look**, with a night sky, a new bird, smoother animations and a panel for the voice you picked.
+- **A shorter voice list:** Juniper, Miles, a new kid called Robin, and the 26 characters. Voices you made yourself stay. Shortcuts on the voices that left are gone.
+- **Autotune is a voice now.** Pick its card and your own voice snaps to the notes. Its page is gone, and so is Surprise me.
+- **Soundboard favorites and search.** Press the heart on a sound to find it under Favorites, or type its name.
+- **Playback modes** for every sound: Play / Restart, Play / Pause, Play / Stop, Play / Overlap, and Push to loop, which repeats a sound for as long as you hold it or its shortcut. They're behind the three dots on each sound, next to Loop.
+- **Trim and cut.** Drag the ends of a sound to shorten it, or mark a piece and cut it out. It opens when you add a sound, and your file is never changed.
+- **Online sounds.** Search Myinstants from the Soundboard, listen on your own, and add what you like. Added sounds are kept on your PC.
+- **Fixed:** headphones and microphones are remembered. Unplug them and plug them in again, even into another USB port, and Mynah goes back to using them.
+- **Fixed:** the end of a sentence no longer drags a woman's voice down into a man's range.
+- **Fixed:** imported RVC voices sound steadier, with a little more delay.
+- **Fixed:** a crash when closing Mynah while a voice was loading.
+
 ## 1.3.0 (30 December 2026)
 
 - **Voices follow your pitch.** The built-in AI voices used to make up their own melody. Now they rise and fall when you do, in their own register. Choose Off, Halfway or Fully in Settings.

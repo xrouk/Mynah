@@ -54,7 +54,7 @@ check that a file came from us and wasn't changed. Download the `.minisig` file 
 to it, then run this in the same folder:
 
 ```powershell
-minisign -Vm Mynah-1.3.0-setup.exe -P RWQ9bjPMRHW04jNxwyYVgj0fC3pnvl5ZGeBQsmjgCikin5GqRhwuuZo3
+minisign -Vm Mynah-1.4.0-setup.exe -P RWQ9bjPMRHW04jNxwyYVgj0fC3pnvl5ZGeBQsmjgCikin5GqRhwuuZo3
 ```
 
 It should say `Signature and comment signature verified`. The same public key is in
@@ -62,26 +62,28 @@ It should say `Signature and comment signature verified`. The same public key is
 
 ## What's in it
 
-- **43 AI voices**: 26 characters and 17 people. Right-click one for a shortcut.
+- **29 AI voices**: Juniper, Miles, Robin the kid and 26 characters. Right-click one
+  for a shortcut. Juniper has an AI model of her own, for the most natural sound.
 - **Your pitch**: they rise and fall when you do, in their own register. Settings
   can turn that down, or let the AI make up its own melody.
-- **Surprise me** invents a new voice from three random ones.
-- **Soundboard** with 12 sounds. Add your own (wav, mp3, ogg, flac, m4a), loop
-  them, and give them shortcuts that work inside games.
+- **Soundboard** with 12 sounds, search and favorites. Add your own (wav, mp3, ogg,
+  flac, m4a), loop them, and give them shortcuts that work inside games. Pressing a sound again can
+  stop, pause, restart or overlap it, or it can repeat for as long as you hold it.
+- **Trim and cut** a sound without touching its file, so you can always undo it.
+- **Online sounds**: search [Myinstants](https://www.myinstants.com), listen, and add
+  what you like to your soundboard.
 - **Clip** turns the last 15 seconds into a sound pad. **Record** saves everything
   others hear to `recordings`.
 - **Voice Lab**: learn a voice from a short clip, blend two voices, import RVC v2
   models, stack 12 effects, or convert a whole recording.
-- **Autotune** with 9 styles, from a light touch to hard tune, a duet and a choir.
-  Pick a key and scale on the piano. When you hold notes, the built-in AI voices
-  sing your melody. Turn AI off to autotune your own voice.
-- **Colors**: 10 themes, light and dark, plus any highlight color, in Settings.
+- **Autotune**: a voice card that snaps your own voice to the notes of A minor.
+- **Colors**: 11 themes, light and dark, plus any highlight color, in Settings.
 - **System tray**: minimizing tucks Mynah away by the clock, where it keeps
   changing your voice and shortcuts keep working. Click the bird to bring it back,
   or right-click it to start, stop, mute or quit. Settings, Run in the background
   turns this off, makes the X button do the same, or starts Mynah with Windows.
 
-![The Autotune page](docs/autotune.png)
+![The Soundboard](docs/soundboard.png)
 
 Your settings, voices and sounds are in the `library` folder next to the app.
 
@@ -91,14 +93,19 @@ natural voice is only sent when you switch **AI off**.
 ## Good to know
 
 - Expect about 0.8 seconds of delay with the built-in voices, or 0.6 with the
-  shortest delay under Settings, Quality and speed. RVC voices take
-  about 0.7. The AI needs to hear part of a word before it can say it.
-- Following your pitch, autotune or both add about 0.04 seconds of delay.
-- Built-in voices have a 16 kHz bandwidth, like a good phone call. RVC voices go
-  up to 48 kHz.
+  shortest delay under Settings, Quality and speed. Juniper and RVC voices take
+  about 1 second. The AI needs to hear part of a word before it can say it.
+- Following your pitch adds about 0.04 seconds of delay.
+- Most built-in voices sound like a good phone call. Juniper and RVC voices are
+  fuller, and run best on a graphics card.
 - RVC import supports v2 models with pitch (`.pth` or `.onnx`). Version 1 models
   and `.index` files are not supported.
 - If the sound breaks up, choose a lighter setting under Settings, Quality and speed.
+- If you unplug your headphones or microphone, Mynah uses them again by itself once
+  they're back.
+- Online sounds come from Myinstants, which isn't part of Mynah. It sees your internet
+  address when you open that view, search, listen or add. People upload the sounds
+  there, so check that you may use one before you stream or publish it.
 - Only copy the voice of someone who has agreed to it.
 
 ## License
@@ -113,7 +120,7 @@ licenses, listed below, in [licenses](licenses) and in [THIRD-PARTY-NOTICES.txt]
 | MeanVC2 voice conversion | [kiarina/MeanVC2-ONNX](https://huggingface.co/kiarina/MeanVC2-ONNX) | Apache-2.0, see `models/meanvc2/NOTICE` |
 | WavLM speaker encoder (`speaker.int8.onnx`) | same | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | ContentVec and RMVPE | [TigreGotico/voiceclonnx-rvc](https://huggingface.co/TigreGotico/voiceclonnx-rvc) | ContentVec MIT, RMVPE Apache-2.0, see `models/rvc` |
-| RVC v2 model design | [RVC project](https://huggingface.co/lj1995/VoiceConversionWebUI) | MIT |
+| RVC v2 model design, and the base model Juniper was trained from | [RVC project](https://huggingface.co/lj1995/VoiceConversionWebUI) | MIT |
 | Speech the bundled voices were made from | [Kokoro 82M](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX) | Apache-2.0 |
 | ONNX Runtime, through [ort](https://docs.rs/crate/ort) | Microsoft | MIT |
 | VB-CABLE, in the installer, unmodified | [VB-Audio](https://www.vb-cable.com) | Donationware, see [VB-Audio's terms](https://vb-audio.com/Services/licensing.htm) |
